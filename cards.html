@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>Thanks Cards</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap');
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans JP', sans-serif; background: #F1F5F9; padding: 40px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 24px; max-width: 1200px; margin: 0 auto; }
+h1 { text-align: center; color: #0F172A; font-size: 28px; margin-bottom: 32px; }
+h1 span { color: #EF4444; }
+.card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 28px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08), 0 4px 12px rgba(0,0,0,0.04);
+  transition: transform 0.2s, box-shadow 0.2s;
+  display: flex;
+  flex-direction: column;
+}
+.card:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,0,0,0.1); }
+.card-accent { position: absolute; top: 0; left: 0; right: 0; height: 4px; }
+.card-header { display: flex; align-items: center; gap: 8px; margin-bottom: 14px; }
+.card-emoji { font-size: 20px; }
+.card-badge {
+  font-size: 11px; font-weight: 700; padding: 3px 10px; border-radius: 99px;
+  letter-spacing: 0.03em;
+}
+.card-category { font-size: 11px; color: #64748B; margin-left: auto; }
+.card-content {
+  font-size: 14px; line-height: 1.75; color: #1E293B; flex: 1;
+  margin-bottom: 16px;
+}
+.card-footer { display: flex; align-items: center; justify-content: space-between; border-top: 1px solid #F1F5F9; padding-top: 12px; }
+.card-writer { font-size: 12px; color: #94A3B8; }
+.card-kudos { font-size: 13px; }
+.card-area { font-size: 10px; color: #94A3B8; background: #F8FAFC; padding: 2px 8px; border-radius: 4px; }
+@media print {
+  body { background: white; padding: 20px; }
+  .card { break-inside: avoid; box-shadow: 0 0 0 1px #E2E8F0; }
+  .card:hover { transform: none; }
+}
+</style>
+</head>
+<body>
+<h1>🙏 <span>Thanks</span> Cards ─ 神奈川・南関東ブロック</h1>
+<div class="grid">
+
+  <div class="card">
+    <div class="card-accent" style="background:#EF4444;"></div>
+    <div class="card-header">
+      <span class="card-emoji">📢</span>
+      <span class="card-badge" style="background:#FEF2F2;color:#991B1B;">街頭活動</span>
+      <span class="card-area">神奈川全体</span>
+      <span class="card-category">活動場所プランニング</span>
+    </div>
+    <div class="card-content">名畑さん、終盤のフクオカさんが候補者とやり取りして早めに情報を引き出すよう調整してくれたのがありがたかったです</div>
+    <div class="card-footer">
+      <span class="card-writer">by 匿名</span>
+      <span class="card-kudos">👍 </span>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-accent" style="background:#EF4444;"></div>
+    <div class="card-header">
+      <span class="card-emoji">📢</span>
+      <span class="card-badge" style="background:#FEF2F2;color:#991B1B;">街頭活動</span>
+      <span class="card-area">川崎中・南（川崎、武蔵小杉、溝の口など）</span>
+      <span class="card-category">ビラ配り・呼び込み</span>
+    </div>
+    <div class="card-content">東京の者ですが、川崎と鶴見でビラ配りのお手伝いしました。私個人は数枚しか受け取ってもらえなかったのですが、今回南関東で全員当選して嬉しいです！候補者の皆様、サポーターの皆様、ありがとうございました！これからも応援しています。神奈川のみなさんに暖かく迎えて頂いて楽しかったです！</div>
+    <div class="card-footer">
+      <span class="card-writer">by Nicolaus</span>
+      <span class="card-kudos">👍 👍 </span>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-accent" style="background:#EF4444;"></div>
+    <div class="card-header">
+      <span class="card-emoji">📢</span>
+      <span class="card-badge" style="background:#FEF2F2;color:#991B1B;">街頭活動</span>
+      <span class="card-area">川崎中・南（川崎、武蔵小杉、溝の口など）</span>
+      <span class="card-category">ビラ配り・呼び込み</span>
+    </div>
+    <div class="card-content">街頭演説場所に、紙クズなどゴミが落ちてた為、ゴミ拾いの声かけをしてくださったかたがいて、ゴミ拾いしたのよかったです。</div>
+    <div class="card-footer">
+      <span class="card-writer">by 匿名</span>
+      <span class="card-kudos">👍 </span>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-accent" style="background:#EF4444;"></div>
+    <div class="card-header">
+      <span class="card-emoji">📢</span>
+      <span class="card-badge" style="background:#FEF2F2;color:#991B1B;">街頭活動</span>
+      <span class="card-area">川崎中・南（川崎、武蔵小杉、溝の口など）</span>
+      <span class="card-category">ビラ配り・呼び込み</span>
+    </div>
+    <div class="card-content">しんごさん、笑顔で聴き取りやすい声でビラ配りしてらしたのが好印象でした！</div>
+    <div class="card-footer">
+      <span class="card-writer">by 江場仁彦</span>
+      <span class="card-kudos"></span>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-accent" style="background:#EF4444;"></div>
+    <div class="card-header">
+      <span class="card-emoji">📢</span>
+      <span class="card-badge" style="background:#FEF2F2;color:#991B1B;">街頭活動</span>
+      <span class="card-area">神奈川全体</span>
+      <span class="card-category">現場リーダー・他党調整</span>
+    </div>
+    <div class="card-content">名畑さん、運転もチラシ調整も現場指揮色々もとお疲れ様でした！大変頼らせていただきました！🤗</div>
+    <div class="card-footer">
+      <span class="card-writer">by しんごfrom神奈川</span>
+      <span class="card-kudos"></span>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-accent" style="background:#EF4444;"></div>
+    <div class="card-header">
+      <span class="card-emoji">📢</span>
+      <span class="card-badge" style="background:#FEF2F2;color:#991B1B;">街頭活動</span>
+      <span class="card-area">横浜北・東（青葉台、センター北・南・日吉、鶴見・相鉄線など）</span>
+      <span class="card-category">ビラ配り・呼び込み</span>
+    </div>
+    <div class="card-content">Nさん、初めての本格的なお手伝いのタイミングで河合さんについてとかチラシ配りのやり方について色々教えてくださってありがとうございました！頼もしかったです！</div>
+    <div class="card-footer">
+      <span class="card-writer">by しんごfrom神奈川</span>
+      <span class="card-kudos"></span>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-accent" style="background:#EF4444;"></div>
+    <div class="card-header">
+      <span class="card-emoji">📢</span>
+      <span class="card-badge" style="background:#FEF2F2;color:#991B1B;">街頭活動</span>
+      <span class="card-area">神奈川全体</span>
+      <span class="card-category">運転・ウグイス</span>
+    </div>
+    <div class="card-content">選挙カーでドライバーとは別に、車両同乗してくれる方が状況発信してくれることで現場スタンバイ組は状況が分かりとても助かりました！</div>
+    <div class="card-footer">
+      <span class="card-writer">by けんしん　横浜市中区</span>
+      <span class="card-kudos">👍 </span>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-accent" style="background:#EF4444;"></div>
+    <div class="card-header">
+      <span class="card-emoji">📢</span>
+      <span class="card-badge" style="background:#FEF2F2;color:#991B1B;">街頭活動</span>
+      <span class="card-area">神奈川全体</span>
+      <span class="card-category">ビラ配り・呼び込み</span>
+    </div>
+    <div class="card-content">現場リーダーが明確でなくても　皆さんそれぞれがやるべき事を自分で判断して活動されていてチームみらいらしかったと思います</div>
+    <div class="card-footer">
+      <span class="card-writer">by トシ</span>
+      <span class="card-kudos">👍 </span>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-accent" style="background:#EF4444;"></div>
+    <div class="card-header">
+      <span class="card-emoji">📢</span>
+      <span class="card-badge" style="background:#FEF2F2;color:#991B1B;">街頭活動</span>
+      <span class="card-area">神奈川全体</span>
+      <span class="card-category">現場リーダー・他党調整</span>
+    </div>
+    <div class="card-content">安野さん、場所取り交渉ありがとうございました。</div>
+    <div class="card-footer">
+      <span class="card-writer">by きようの</span>
+      <span class="card-kudos">👍 👍 </span>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-accent" style="background:#EF4444;"></div>
+    <div class="card-header">
+      <span class="card-emoji">📢</span>
+      <span class="card-badge" style="background:#FEF2F2;color:#991B1B;">街頭活動</span>
+      <span class="card-area">川崎中・南（川崎、武蔵小杉、溝の口など）</span>
+      <span class="card-category">準備・物品</span>
+    </div>
+    <div class="card-content">バーディーさん、手話通訳者の手配ありがとうございました。</div>
+    <div class="card-footer">
+      <span class="card-writer">by きようの</span>
+      <span class="card-kudos">👍 👍 </span>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-accent" style="background:#EF4444;"></div>
+    <div class="card-header">
+      <span class="card-emoji">📢</span>
+      <span class="card-badge" style="background:#FEF2F2;color:#991B1B;">街頭活動</span>
+      <span class="card-area">神奈川全体</span>
+      <span class="card-category">活動場所プランニング</span>
+    </div>
+    <div class="card-content">にっしーさん、ありがとうございました。学生さんなので色々大変だったと思いますが、初動としてはとても助かりました。</div>
+    <div class="card-footer">
+      <span class="card-writer">by きようの</span>
+      <span class="card-kudos">👍 </span>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-accent" style="background:#EF4444;"></div>
+    <div class="card-header">
+      <span class="card-emoji">📢</span>
+      <span class="card-badge" style="background:#FEF2F2;color:#991B1B;">街頭活動</span>
+      <span class="card-area">神奈川全体</span>
+      <span class="card-category">現場リーダー・他党調整</span>
+    </div>
+    <div class="card-content">他政党調整という大役を務めさせて頂いたのは非常に勉強になり、国政選挙の裏側の一端を知ることができた。選挙が始まってからやり始めたこともあり、本業をやりながらだったため充分な時間がとれず職責を全うできたとは言い難い。事前に役回りが分かっていればもっと時間をとってしっかりコミットできたと思う。次回は秘書や地方議員が行う役回りとなるだろうが、いちサポーターとして代え難い貴重な経験値を積ませて頂いたことに感謝申し上げます。至らずに候補者や運動員、他党の皆様に迷惑をおかけしたことをお詫び致しますと共に、全ての皆様に御礼申し上げます。</div>
+    <div class="card-footer">
+      <span class="card-writer">by 安野(やすの)@小田原</span>
+      <span class="card-kudos">👍 👍 👍 </span>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-accent" style="background:#EF4444;"></div>
+    <div class="card-header">
+      <span class="card-emoji">📢</span>
+      <span class="card-badge" style="background:#FEF2F2;color:#991B1B;">街頭活動</span>
+      <span class="card-area">神奈川全体</span>
+      <span class="card-category">運転・ウグイス</span>
+    </div>
+    <div class="card-content">圧倒的な名畑さん（山田さんサポート）の行動力と判断力に目を奪われた。数日ご一緒できて、とても楽しかったです。ありがとうございました！！</div>
+    <div class="card-footer">
+      <span class="card-writer">by usako</span>
+      <span class="card-kudos"></span>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-accent" style="background:#EF4444;"></div>
+    <div class="card-header">
+      <span class="card-emoji">📢</span>
+      <span class="card-badge" style="background:#FEF2F2;color:#991B1B;">街頭活動</span>
+      <span class="card-area">神奈川全体</span>
+      <span class="card-category">ビラ配り・呼び込み</span>
+    </div>
+    <div class="card-content">参院選の時と比べて、皆さんの行動がさらに素晴らしくて、みんなで作り上げていく、まさにチームみらいって感じで最高でした！</div>
+    <div class="card-footer">
+      <span class="card-writer">by あきこ</span>
+      <span class="card-kudos"></span>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-accent" style="background:#EF4444;"></div>
+    <div class="card-header">
+      <span class="card-emoji">📢</span>
+      <span class="card-badge" style="background:#FEF2F2;color:#991B1B;">街頭活動</span>
+      <span class="card-area">神奈川全体</span>
+      <span class="card-category">ビラ配り・呼び込み</span>
+    </div>
+    <div class="card-content">nさん、毎日朝から最後まで本当にお疲れさまでした。河合さんと二人活動の場所もあったこと、特に平日は準備から片付けまで本当に大変だったと思います。活動最終日、河合さんが最適な場所で出来るよう先発隊で雪のしんしんと降りしきる中、センター北駅周辺を歩き回り続ける最後まで諦めないｎさんに頭が下がりました。</div>
+    <div class="card-footer">
+      <span class="card-writer">by ナカちゃん</span>
+      <span class="card-kudos">👍 </span>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-accent" style="background:#EF4444;"></div>
+    <div class="card-header">
+      <span class="card-emoji">📢</span>
+      <span class="card-badge" style="background:#FEF2F2;color:#991B1B;">街頭活動</span>
+      <span class="card-area">神奈川全体</span>
+      <span class="card-category">ビラ配り・呼び込み</span>
+    </div>
+    <div class="card-content">フクオカさん、街頭で新規サポさんが絡まれてる際、溝の口でも別の絡んできそうな人がいた際対応していただきとても心強かったです。ありがとうございました。自分だったらどのように対応できたのか、答えが出てないです。。</div>
+    <div class="card-footer">
+      <span class="card-writer">by ナカちゃん</span>
+      <span class="card-kudos"></span>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-accent" style="background:#EF4444;"></div>
+    <div class="card-header">
+      <span class="card-emoji">📢</span>
+      <span class="card-badge" style="background:#FEF2F2;color:#991B1B;">街頭活動</span>
+      <span class="card-area">神奈川全体</span>
+      <span class="card-category">活動場所プランニング</span>
+    </div>
+    <div class="card-content">千葉の街頭場所選定には小林さんのサポートもある大変な中、千葉サポさんのご協力で地元意見を反映しながら確定でき、非常にありがたく、また現地でもとても助けていただきました。そして最後の千葉サポMGで、河合さんが千葉に来てくれて助かったとの言葉があり、チみサポしていて本当によかったなと思えたとても嬉しい瞬間でした。また南関東ブロックで連携して行きたいです。</div>
+    <div class="card-footer">
+      <span class="card-writer">by ナカちゃん</span>
+      <span class="card-kudos"></span>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-accent" style="background:#EF4444;"></div>
+    <div class="card-header">
+      <span class="card-emoji">📢</span>
+      <span class="card-badge" style="background:#FEF2F2;color:#991B1B;">街頭活動</span>
+      <span class="card-area">神奈川全体</span>
+      <span class="card-category">その他</span>
+    </div>
+    <div class="card-content">さくさん、連日のMG設定、スプシのアップデートなど、神奈川全体を細やかに助けていただきありがとうございました。</div>
+    <div class="card-footer">
+      <span class="card-writer">by ナカちゃん</span>
+      <span class="card-kudos"></span>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-accent" style="background:#EF4444;"></div>
+    <div class="card-header">
+      <span class="card-emoji">📢</span>
+      <span class="card-badge" style="background:#FEF2F2;color:#991B1B;">街頭活動</span>
+      <span class="card-area">神奈川全体</span>
+      <span class="card-category">その他</span>
+    </div>
+    <div class="card-content">nさんの大活躍をはじめ、救世主のように現れたけんしんさん、どんなことも受け止めて手を動かすフローレンスさん、全体が見えているさくさん、頼りになりすぎるフクオカさん、色々思うところはあったけどぐっとこらえて走り回ってくれた安野さん、気が付くとあれこれ整えてくれたきようのさん、受付を丸投げしても笑顔で対応してくれたUSAKOさん、そのほか街頭活動でお会いできた方もお会いできなかった方も本当にかっこよかったです！みんなの姿を見て投票をした人が絶対にいたと思います！</div>
+    <div class="card-footer">
+      <span class="card-writer">by meg⿻湘南</span>
+      <span class="card-kudos"></span>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-accent" style="background:#F59E0B;"></div>
+    <div class="card-header">
+      <span class="card-emoji">💬</span>
+      <span class="card-badge" style="background:#FFFBEB;color:#92400E;">コミュニケーション</span>
+      
+      <span class="card-category">新規・初心者対応</span>
+    </div>
+    <div class="card-content">LINEの使い方よくわからず、親切にメンションのやり方を教えてくれました。</div>
+    <div class="card-footer">
+      <span class="card-writer">by れもんあんぱん</span>
+      <span class="card-kudos">👍 </span>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-accent" style="background:#F59E0B;"></div>
+    <div class="card-header">
+      <span class="card-emoji">💬</span>
+      <span class="card-badge" style="background:#FFFBEB;color:#92400E;">コミュニケーション</span>
+      
+      <span class="card-category">オープンチャット</span>
+    </div>
+    <div class="card-content">使い方の案内やスレッドへの誘導など適宜発生していて良かったと思いました</div>
+    <div class="card-footer">
+      <span class="card-writer">by たの@茅ヶ崎</span>
+      <span class="card-kudos"></span>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-accent" style="background:#3B82F6;"></div>
+    <div class="card-header">
+      <span class="card-emoji">📱</span>
+      <span class="card-badge" style="background:#EFF6FF;color:#1E3A8A;">SNS・切り抜き</span>
+      
+      <span class="card-category">候補者アカウント</span>
+    </div>
+    <div class="card-content">河合さんはSNS担当が最初から明示されていたので相談窓口側分かり助かった</div>
+    <div class="card-footer">
+      <span class="card-writer">by けんしん　横浜市中区</span>
+      <span class="card-kudos"></span>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-accent" style="background:#3B82F6;"></div>
+    <div class="card-header">
+      <span class="card-emoji">📱</span>
+      <span class="card-badge" style="background:#EFF6FF;color:#1E3A8A;">SNS・切り抜き</span>
+      
+      <span class="card-category">切り抜き作業</span>
+    </div>
+    <div class="card-content">動画説明会などを開催していただきありがとうございました。初心者でどの程度貢献できたのかは分かりませんが、見てくれる人がいると嬉しかったです。</div>
+    <div class="card-footer">
+      <span class="card-writer">by 匿名</span>
+      <span class="card-kudos"></span>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-accent" style="background:#3B82F6;"></div>
+    <div class="card-header">
+      <span class="card-emoji">📱</span>
+      <span class="card-badge" style="background:#EFF6FF;color:#1E3A8A;">SNS・切り抜き</span>
+      
+      <span class="card-category">全体施策</span>
+    </div>
+    <div class="card-content">みるくさん、情報アクセシビリティのことを考えてドンドン動いてくださりありがとうございました。とても必要な観点だと思いました。</div>
+    <div class="card-footer">
+      <span class="card-writer">by きようの</span>
+      <span class="card-kudos"></span>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>

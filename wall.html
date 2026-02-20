@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>Thanks Wall</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap');
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans JP', sans-serif; background: #0F172A; min-height: 100vh; padding: 40px; }
+h1 { text-align: center; color: #fff; font-size: 36px; margin-bottom: 8px; }
+h1 span { color: #FBBF24; }
+.subtitle { text-align: center; color: #64748B; font-size: 14px; margin-bottom: 40px; }
+.count-bar { display: flex; justify-content: center; gap: 32px; margin-bottom: 36px; }
+.count-item { text-align: center; }
+.count-num { font-size: 36px; font-weight: 700; }
+.count-label { font-size: 11px; color: #94A3B8; }
+.wall {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+.sticky {
+  padding: 20px;
+  border-radius: 4px;
+  position: relative;
+  min-height: 120px;
+  display: flex;
+  flex-direction: column;
+  transform: rotate(var(--rot));
+  transition: transform 0.2s;
+  box-shadow: 2px 3px 8px rgba(0,0,0,0.3);
+}
+.sticky:hover { transform: rotate(0deg) scale(1.03); z-index: 10; }
+.sticky-content {
+  font-size: 13px; line-height: 1.7; color: #1E293B; flex: 1;
+  overflow: hidden;
+}
+.sticky-footer {
+  display: flex; justify-content: space-between; align-items: center;
+  margin-top: 10px; font-size: 11px; color: #64748B;
+}
+.sticky-source {
+  font-size: 10px; font-weight: 700; letter-spacing: 0.05em;
+  margin-bottom: 8px;
+}
+@media print {
+  body { background: #0F172A; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
+</style>
+</head>
+<body>
+<h1>🙏 <span>Thanks</span> Wall</h1>
+<p class="subtitle">神奈川・南関東ブロック ─ みんなの「ありがとう」を集めました</p>
+<div class="count-bar">
+<div class="count-item"><div class="count-num" style="color:#EF4444;">19</div><div class="count-label">📢 街頭活動</div></div>
+<div class="count-item"><div class="count-num" style="color:#F59E0B;">2</div><div class="count-label">💬 コミュニケーション</div></div>
+<div class="count-item"><div class="count-num" style="color:#3B82F6;">3</div><div class="count-label">📱 SNS・切り抜き</div></div>
+</div>
+<div class="wall">
+  <div class="sticky" style="background:#FEF9C3;--rot:0.7deg;">
+    <div class="sticky-source" style="color:#EF4444;">📢 街頭活動 / 活動場所プランニング</div>
+    <div class="sticky-content">名畑さん、終盤のフクオカさんが候補者とやり取りして早めに情報を引き出すよう調整してくれたのがありがたかったです</div>
+    <div class="sticky-footer"><span>by 匿名</span><span>👍</span></div>
+  </div>
+  <div class="sticky" style="background:#FDE68A;--rot:-2.4deg;">
+    <div class="sticky-source" style="color:#EF4444;">📢 街頭活動 / ビラ配り・呼び込み</div>
+    <div class="sticky-content">東京の者ですが、川崎と鶴見でビラ配りのお手伝いしました。私個人は数枚しか受け取ってもらえなかったのですが、今回南関東で全員当選して嬉しいです！候補者の皆様、サポーターの皆様、ありがとうございました！これからも応援しています。神奈川のみなさんに暖かく迎えて頂いて楽しかったです！</div>
+    <div class="sticky-footer"><span>by Nicolaus</span><span>👍👍</span></div>
+  </div>
+  <div class="sticky" style="background:#FFEDD5;--rot:-1.1deg;">
+    <div class="sticky-source" style="color:#EF4444;">📢 街頭活動 / ビラ配り・呼び込み</div>
+    <div class="sticky-content">街頭演説場所に、紙クズなどゴミが落ちてた為、ゴミ拾いの声かけをしてくださったかたがいて、ゴミ拾いしたのよかったです。</div>
+    <div class="sticky-footer"><span>by 匿名</span><span>👍</span></div>
+  </div>
+  <div class="sticky" style="background:#FFF7ED;--rot:-1.4deg;">
+    <div class="sticky-source" style="color:#EF4444;">📢 街頭活動 / ビラ配り・呼び込み</div>
+    <div class="sticky-content">しんごさん、笑顔で聴き取りやすい声でビラ配りしてらしたのが好印象でした！</div>
+    <div class="sticky-footer"><span>by 江場仁彦</span><span></span></div>
+  </div>
+  <div class="sticky" style="background:#ECFDF5;--rot:1.2deg;">
+    <div class="sticky-source" style="color:#EF4444;">📢 街頭活動 / 現場リーダー・他党調整</div>
+    <div class="sticky-content">名畑さん、運転もチラシ調整も現場指揮色々もとお疲れ様でした！大変頼らせていただきました！🤗</div>
+    <div class="sticky-footer"><span>by しんごfrom神奈川</span><span></span></div>
+  </div>
+  <div class="sticky" style="background:#F0FDF4;--rot:0.9deg;">
+    <div class="sticky-source" style="color:#EF4444;">📢 街頭活動 / ビラ配り・呼び込み</div>
+    <div class="sticky-content">Nさん、初めての本格的なお手伝いのタイミングで河合さんについてとかチラシ配りのやり方について色々教えてくださってありがとうございました！頼もしかったです！</div>
+    <div class="sticky-footer"><span>by しんごfrom神奈川</span><span></span></div>
+  </div>
+  <div class="sticky" style="background:#EFF6FF;--rot:2.0deg;">
+    <div class="sticky-source" style="color:#EF4444;">📢 街頭活動 / 運転・ウグイス</div>
+    <div class="sticky-content">選挙カーでドライバーとは別に、車両同乗してくれる方が状況発信してくれることで現場スタンバイ組は状況が分かりとても助かりました！</div>
+    <div class="sticky-footer"><span>by けんしん　横浜市中区</span><span>👍</span></div>
+  </div>
+  <div class="sticky" style="background:#F5F3FF;--rot:-2.1deg;">
+    <div class="sticky-source" style="color:#EF4444;">📢 街頭活動 / ビラ配り・呼び込み</div>
+    <div class="sticky-content">現場リーダーが明確でなくても　皆さんそれぞれがやるべき事を自分で判断して活動されていてチームみらいらしかったと思います</div>
+    <div class="sticky-footer"><span>by トシ</span><span>👍</span></div>
+  </div>
+  <div class="sticky" style="background:#FDF2F8;--rot:-0.4deg;">
+    <div class="sticky-source" style="color:#EF4444;">📢 街頭活動 / 現場リーダー・他党調整</div>
+    <div class="sticky-content">安野さん、場所取り交渉ありがとうございました。</div>
+    <div class="sticky-footer"><span>by きようの</span><span>👍👍</span></div>
+  </div>
+  <div class="sticky" style="background:#FEF2F2;--rot:-2.4deg;">
+    <div class="sticky-source" style="color:#EF4444;">📢 街頭活動 / 準備・物品</div>
+    <div class="sticky-content">バーディーさん、手話通訳者の手配ありがとうございました。</div>
+    <div class="sticky-footer"><span>by きようの</span><span>👍👍</span></div>
+  </div>
+  <div class="sticky" style="background:#FFF1F2;--rot:-1.4deg;">
+    <div class="sticky-source" style="color:#EF4444;">📢 街頭活動 / 活動場所プランニング</div>
+    <div class="sticky-content">にっしーさん、ありがとうございました。学生さんなので色々大変だったと思いますが、初動としてはとても助かりました。</div>
+    <div class="sticky-footer"><span>by きようの</span><span>👍</span></div>
+  </div>
+  <div class="sticky" style="background:#FFFBEB;--rot:0.0deg;">
+    <div class="sticky-source" style="color:#EF4444;">📢 街頭活動 / 現場リーダー・他党調整</div>
+    <div class="sticky-content">他政党調整という大役を務めさせて頂いたのは非常に勉強になり、国政選挙の裏側の一端を知ることができた。選挙が始まってからやり始めたこともあり、本業をやりながらだったため充分な時間がとれず職責を全うできたとは言い難い。事前に役回りが分かっていればもっと時間をとってしっかりコミットできたと思う。次回は秘書や地方議員が行う役回りとなるだろうが、いちサポーターとして代え難い貴重な経験値を積ませて頂いた...</div>
+    <div class="sticky-footer"><span>by 安野(やすの)@小田原</span><span>👍👍👍</span></div>
+  </div>
+  <div class="sticky" style="background:#FEF9C3;--rot:-2.4deg;">
+    <div class="sticky-source" style="color:#EF4444;">📢 街頭活動 / 運転・ウグイス</div>
+    <div class="sticky-content">圧倒的な名畑さん（山田さんサポート）の行動力と判断力に目を奪われた。数日ご一緒できて、とても楽しかったです。ありがとうございました！！</div>
+    <div class="sticky-footer"><span>by usako</span><span></span></div>
+  </div>
+  <div class="sticky" style="background:#FDE68A;--rot:-1.5deg;">
+    <div class="sticky-source" style="color:#EF4444;">📢 街頭活動 / ビラ配り・呼び込み</div>
+    <div class="sticky-content">参院選の時と比べて、皆さんの行動がさらに素晴らしくて、みんなで作り上げていく、まさにチームみらいって感じで最高でした！</div>
+    <div class="sticky-footer"><span>by あきこ</span><span></span></div>
+  </div>
+  <div class="sticky" style="background:#FFEDD5;--rot:0.7deg;">
+    <div class="sticky-source" style="color:#EF4444;">📢 街頭活動 / ビラ配り・呼び込み</div>
+    <div class="sticky-content">nさん、毎日朝から最後まで本当にお疲れさまでした。河合さんと二人活動の場所もあったこと、特に平日は準備から片付けまで本当に大変だったと思います。活動最終日、河合さんが最適な場所で出来るよう先発隊で雪のしんしんと降りしきる中、センター北駅周辺を歩き回り続ける最後まで諦めないｎさんに頭が下がりました。</div>
+    <div class="sticky-footer"><span>by ナカちゃん</span><span>👍</span></div>
+  </div>
+  <div class="sticky" style="background:#FFF7ED;--rot:0.2deg;">
+    <div class="sticky-source" style="color:#EF4444;">📢 街頭活動 / ビラ配り・呼び込み</div>
+    <div class="sticky-content">フクオカさん、街頭で新規サポさんが絡まれてる際、溝の口でも別の絡んできそうな人がいた際対応していただきとても心強かったです。ありがとうございました。自分だったらどのように対応できたのか、答えが出てないです。。</div>
+    <div class="sticky-footer"><span>by ナカちゃん</span><span></span></div>
+  </div>
+  <div class="sticky" style="background:#ECFDF5;--rot:-1.4deg;">
+    <div class="sticky-source" style="color:#EF4444;">📢 街頭活動 / 活動場所プランニング</div>
+    <div class="sticky-content">千葉の街頭場所選定には小林さんのサポートもある大変な中、千葉サポさんのご協力で地元意見を反映しながら確定でき、非常にありがたく、また現地でもとても助けていただきました。そして最後の千葉サポMGで、河合さんが千葉に来てくれて助かったとの言葉があり、チみサポしていて本当によかったなと思えたとても嬉しい瞬間でした。また南関東ブロックで連携して行きたいです。</div>
+    <div class="sticky-footer"><span>by ナカちゃん</span><span></span></div>
+  </div>
+  <div class="sticky" style="background:#F0FDF4;--rot:0.4deg;">
+    <div class="sticky-source" style="color:#EF4444;">📢 街頭活動 / その他</div>
+    <div class="sticky-content">さくさん、連日のMG設定、スプシのアップデートなど、神奈川全体を細やかに助けていただきありがとうございました。</div>
+    <div class="sticky-footer"><span>by ナカちゃん</span><span></span></div>
+  </div>
+  <div class="sticky" style="background:#EFF6FF;--rot:1.5deg;">
+    <div class="sticky-source" style="color:#EF4444;">📢 街頭活動 / その他</div>
+    <div class="sticky-content">nさんの大活躍をはじめ、救世主のように現れたけんしんさん、どんなことも受け止めて手を動かすフローレンスさん、全体が見えているさくさん、頼りになりすぎるフクオカさん、色々思うところはあったけどぐっとこらえて走り回ってくれた安野さん、気が付くとあれこれ整えてくれたきようのさん、受付を丸投げしても笑顔で対応してくれたUSAKOさん、そのほか街頭活動でお会いできた方もお会いできなかった方も本当にかっ...</div>
+    <div class="sticky-footer"><span>by meg⿻湘南</span><span></span></div>
+  </div>
+  <div class="sticky" style="background:#F5F3FF;--rot:-2.5deg;">
+    <div class="sticky-source" style="color:#F59E0B;">💬 コミュニケーション / 新規・初心者対応</div>
+    <div class="sticky-content">LINEの使い方よくわからず、親切にメンションのやり方を教えてくれました。</div>
+    <div class="sticky-footer"><span>by れもんあんぱん</span><span>👍</span></div>
+  </div>
+  <div class="sticky" style="background:#FDF2F8;--rot:1.5deg;">
+    <div class="sticky-source" style="color:#F59E0B;">💬 コミュニケーション / オープンチャット</div>
+    <div class="sticky-content">使い方の案内やスレッドへの誘導など適宜発生していて良かったと思いました</div>
+    <div class="sticky-footer"><span>by たの@茅ヶ崎</span><span></span></div>
+  </div>
+  <div class="sticky" style="background:#FEF2F2;--rot:1.0deg;">
+    <div class="sticky-source" style="color:#3B82F6;">📱 SNS・切り抜き / 候補者アカウント</div>
+    <div class="sticky-content">河合さんはSNS担当が最初から明示されていたので相談窓口側分かり助かった</div>
+    <div class="sticky-footer"><span>by けんしん　横浜市中区</span><span></span></div>
+  </div>
+  <div class="sticky" style="background:#FFF1F2;--rot:-0.8deg;">
+    <div class="sticky-source" style="color:#3B82F6;">📱 SNS・切り抜き / 切り抜き作業</div>
+    <div class="sticky-content">動画説明会などを開催していただきありがとうございました。初心者でどの程度貢献できたのかは分かりませんが、見てくれる人がいると嬉しかったです。</div>
+    <div class="sticky-footer"><span>by 匿名</span><span></span></div>
+  </div>
+  <div class="sticky" style="background:#FFFBEB;--rot:-1.7deg;">
+    <div class="sticky-source" style="color:#3B82F6;">📱 SNS・切り抜き / 全体施策</div>
+    <div class="sticky-content">みるくさん、情報アクセシビリティのことを考えてドンドン動いてくださりありがとうございました。とても必要な観点だと思いました。</div>
+    <div class="sticky-footer"><span>by きようの</span><span></span></div>
+  </div>
+</div>
+</body>
+</html>
